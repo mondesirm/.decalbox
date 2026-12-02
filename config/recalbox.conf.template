@@ -39,7 +39,7 @@ emulationstation.theme.folder=decode-arcade
 # --- School hardening stubs -------------------------------------------------
 # Uncomment after verifying the exact key names (see docs/school-hardening.md).
 
-# Root / SFTP password. Default is root / recalboxroot. (verify which works)
+# Root / SFTP password. Change the Recalbox default. (verify which works)
 #system.default_password=__ROOT_PASSWORD__
 
 # Samba share (\\RECALBOX) is open read/write. Recommended OFF in school. (verify)
