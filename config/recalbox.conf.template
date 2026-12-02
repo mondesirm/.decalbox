@@ -1,0 +1,60 @@
+# ============================================================================
+# decalbox - recalbox.conf TEMPLATE (Recalbox 10.1.2, Raspberry Pi 5)
+#
+# This is NOT a full recalbox.conf. Recalbox generates the full file on first
+# boot at /recalbox/share/system/recalbox.conf. Either:
+#   - merge the lines below into that file, or
+#   - use scripts/apply-secrets.sh to render build/recalbox.conf and review it
+#     before copying it over (back up the original first).
+#
+# Placeholders (replaced by scripts/apply-secrets.sh from a gitignored .env):
+#   __WIFI_SSID__  __WIFI_KEY__  __WIFI2_SSID__  __WIFI2_KEY__  __ROOT_PASSWORD__
+#
+# Lines tagged (verify) were not confirmed on a live 10.1.2 device: check the
+# exact key name in your generated recalbox.conf before relying on them.
+# ============================================================================
+
+# --- Wi-Fi: primary + fallback (section "Wifi") -----------------------------
+# Recalbox joins the first available network and encrypts keys on first boot.
+# Leave DHCP on (no wifi.ip).
+wifi.enabled=1
+wifi.ssid=__WIFI_SSID__
+wifi.key=__WIFI_KEY__
+wifi2.ssid=__WIFI2_SSID__
+wifi2.key=__WIFI2_KEY__
+# A third network is possible with wifi3.ssid / wifi3.key.
+# Special characters in a key may need a backslash (older doc, tested with & !).
+# If a network fails to join, retry with the offending character escaped.
+
+# --- Language / keyboard / timezone (section E) (verify key names) ----------
+system.language=fr_FR
+system.kblayout=fr
+system.timezone=Europe/Paris
+
+# --- Theme ------------------------------------------------------------------
+# Install themes/decode-arcade to /recalbox/share/themes/ first. Switching is
+# instant; recalbox-next is the fallback.
+emulationstation.theme.folder=decode-arcade
+
+# --- School hardening stubs -------------------------------------------------
+# Uncomment after verifying the exact key names (see docs/school-hardening.md).
+
+# Root / SFTP password. Change the Recalbox default. (verify which works)
+#system.default_password=__ROOT_PASSWORD__
+
+# Samba share (\\RECALBOX) is open read/write. Recommended OFF in school. (verify)
+#system.samba.enabled=0
+
+# SSH / SFTP. Keep on while you maintain the box; it is your escape hatch. (verify)
+#system.ssh.enabled=1
+
+# Web Manager on port 80, no per-user login. (verify)
+#system.manager.enabled=0
+
+# Kiosk menu: default | bartop (reduced) | none (only game search).
+# Test before sealing the machine and keep SSH to undo it. (verify)
+#emulationstation.menu=bartop
+
+# --- Library curation (see docs/library-curation.md) ------------------------
+# Hide a whole system (no "emulationstation." prefix), for example:
+#atomiswave.ignore=1

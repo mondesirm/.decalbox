@@ -1,0 +1,15 @@
+# Secrets and generated files containing real values
+.env
+secrets.env
+*.env
+!.env.example
+!secrets.example.env
+build/
+recalbox.conf
+*.local.conf
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
