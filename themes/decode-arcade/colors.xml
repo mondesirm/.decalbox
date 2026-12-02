@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Palette reference (.decode / ecole-decode.fr). ES colours are RRGGBB[AA], no '#'.
+     Values are inlined in theme.xml; this file documents them and is the single place to edit.
+     background        0A0A0A      text            FDFDFD
+     purple-primary    5E20F0      body text       DADADA
+     purple-tertiary   824FFF      secondary text  A0A0A0
+     purple-secondary  B08EFF      panel           4A4A4A26
+     glow              966CFF      border          E3E3E33B
+     green accent      22FF17      danger          FF0A0E
+     warning           FF8C00
+-->
+<theme>
+  <formatVersion>4</formatVersion>
+</theme>

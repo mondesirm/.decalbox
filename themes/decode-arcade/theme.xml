@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  decode-arcade: starter Recalbox / EmulationStation theme, .decode palette.
+  Structure follows the notes in the project plan (recalbox="10.0", views
+  system / detailed / basic / menu / gameclip). Not yet validated on a device:
+  compare with a stock theme such as recalbox-next if a view looks wrong, and
+  check themes.log. Custom objects need extra="true".
+-->
+<theme recalbox="10.0" compatibility="hdmi" resolutions="hd,fhd">
+  <formatVersion>4</formatVersion>
+  <include>./colors.xml</include>
+
+  <view name="system">
+    <image name="background" extra="true">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <path>./art/splash.jpg</path>
+      <tile>false</tile>
+      <color>FFFFFF22</color>
+      <zIndex>0</zIndex>
+    </image>
+
+    <image name="decodeLogo" extra="true">
+      <pos>0.03 0.03</pos>
+      <origin>0 0</origin>
+      <maxSize>0.18 0.08</maxSize>
+      <path>./art/Logo_Blanc.svg</path>
+      <zIndex>50</zIndex>
+    </image>
+
+    <text name="systembar_tag" extra="true">
+      <pos>0.5 0.93</pos>
+      <origin>0.5 0.5</origin>
+      <size>0.9 0.05</size>
+      <text>[ DECODE ARCADE ]</text>
+      <fontPath>./fonts/SpaceMono-Regular.ttf</fontPath>
+      <fontSize>0.028</fontSize>
+      <color>B08EFF</color>
+      <alignment>center</alignment>
+      <zIndex>50</zIndex>
+    </text>
+
+    <textlist name="systemcarousel">
+      <pos>0.0 0.30</pos>
+      <size>1.0 0.40</size>
+      <selectorColor>5E20F0</selectorColor>
+      <selectedColor>FDFDFD</selectedColor>
+      <primaryColor>DADADA</primaryColor>
+      <secondaryColor>A0A0A0</secondaryColor>
+      <fontPath>./fonts/SpaceGrotesk-Regular.ttf</fontPath>
+      <fontSize>0.06</fontSize>
+      <alignment>center</alignment>
+      <zIndex>10</zIndex>
+    </textlist>
+  </view>
+
+  <view name="basic,detailed">
+    <image name="background">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <path>./art/splash.jpg</path>
+      <color>FFFFFF18</color>
+      <zIndex>0</zIndex>
+    </image>
+
+    <image name="logo">
+      <pos>0.03 0.03</pos>
+      <origin>0 0</origin>
+      <maxSize>0.16 0.07</maxSize>
+      <path>./art/Logo_Blanc.svg</path>
+      <zIndex>50</zIndex>
+    </image>
+
+    <textlist name="gamelist">
+      <pos>0.03 0.16</pos>
+      <size>0.55 0.68</size>
+      <selectorColor>5E20F0</selectorColor>
+      <selectedColor>FDFDFD</selectedColor>
+      <primaryColor>DADADA</primaryColor>
+      <secondaryColor>A0A0A0</secondaryColor>
+      <fontPath>./fonts/SpaceMono-Regular.ttf</fontPath>
+      <fontSize>0.032</fontSize>
+      <zIndex>20</zIndex>
+    </textlist>
+
+    <image name="md_image">
+      <pos>0.80 0.34</pos>
+      <origin>0.5 0.5</origin>
+      <maxSize>0.34 0.40</maxSize>
+      <zIndex>30</zIndex>
+    </image>
+
+    <text name="md_description">
+      <pos>0.62 0.58</pos>
+      <size>0.35 0.24</size>
+      <fontPath>./fonts/SpaceGrotesk-Regular.ttf</fontPath>
+      <fontSize>0.026</fontSize>
+      <color>DADADA</color>
+      <zIndex>30</zIndex>
+    </text>
+  </view>
+
+  <view name="menu">
+    <image name="background">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <path>./art/splash.jpg</path>
+      <color>FFFFFF18</color>
+    </image>
+    <menuBackground name="menubg">
+      <color>0A0A0AF2</color>
+    </menuBackground>
+    <menuText name="menutext">
+      <color>DADADA</color>
+      <selectedColor>FDFDFD</selectedColor>
+      <selectorColor>5E20F0</selectorColor>
+      <fontPath>./fonts/SpaceGrotesk-Regular.ttf</fontPath>
+    </menuText>
+  </view>
+</theme>
